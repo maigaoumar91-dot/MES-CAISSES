@@ -240,10 +240,10 @@ function bakInfo(){
   e.innerHTML=days>=7?esc(t)+' <span class="warn">Plus de 7 jours, pensez à sauvegarder.</span>':esc(t);
 }
 async function backup(){
-  const name='mes-caisses-'+today()+'.json';
+  const name='mes-caisses-sauvegarde.json';
   const data=JSON.stringify({app:'mes-caisses',v:1,date:new Date().toISOString(),mvts:M},null,1);
   const blob=new Blob([data],{type:'application/json'});
-  const done=()=>{try{localStorage.setItem(KB,String(Date.now()))}catch(e){}bakInfo();$('#bmsg').textContent='Sauvegarde prête ('+M.length+' mouvements). Gardez-la dans Fichiers, iCloud ou envoyez-la-vous par WhatsApp.'};
+  const done=()=>{try{localStorage.setItem(KB,String(Date.now()))}catch(e){}bakInfo();$('#bmsg').textContent='Sauvegarde prête ('+M.length+' mouvements). Dans Fichiers, enregistrez-la au même endroit que la précédente et choisissez Remplacer.'};
   try{
     const f=new File([blob],name,{type:'application/json'});
     if(navigator.canShare&&navigator.canShare({files:[f]})){await navigator.share({files:[f],title:name});done();return}
