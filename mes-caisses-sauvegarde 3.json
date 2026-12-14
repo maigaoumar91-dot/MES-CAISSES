@@ -1,0 +1,398 @@
+{
+ "app": "mes-caisses",
+ "v": 1,
+ "date": "2026-12-14T19:21:51.284Z",
+ "mvts": [
+  {
+   "id": "mxglmgdg4tdn",
+   "caisse": "es",
+   "type": "s",
+   "montant": 5000,
+   "date": "2026-12-09",
+   "lib": "Pâté et yaourt Mme Diallo",
+   "ts": 1796849205604
+  },
+  {
+   "id": "mxglnchqy3k7",
+   "caisse": "es",
+   "type": "s",
+   "montant": 1900,
+   "date": "2026-12-09",
+   "lib": "Médicaments Ibex 2 boites",
+   "ts": 1796849247231
+  },
+  {
+   "id": "mxhdmidnr43o",
+   "caisse": "pp",
+   "type": "t",
+   "montant": 300000,
+   "date": "2026-12-10",
+   "lib": "Petits billets",
+   "ts": 1796896237451,
+   "dest": "pc"
+  },
+  {
+   "id": "mxhdmyoejrqu",
+   "caisse": "jt",
+   "type": "t",
+   "montant": 175000,
+   "date": "2026-12-10",
+   "lib": "",
+   "ts": 1796896258574,
+   "dest": "pp"
+  },
+  {
+   "id": "mxhdq53518hx",
+   "caisse": "re",
+   "type": "e",
+   "montant": 82750,
+   "date": "2026-12-09",
+   "lib": "Ventes du 091226",
+   "ts": 1796896406849
+  },
+  {
+   "id": "mxhiqpt2ajr1",
+   "caisse": "pp",
+   "type": "e",
+   "montant": 479015,
+   "date": "2026-12-10",
+   "lib": "Vente du 091226",
+   "ts": 1796904831782
+  },
+  {
+   "id": "mxhis4sk4p5y",
+   "caisse": "pp",
+   "type": "e",
+   "montant": 125000,
+   "date": "2026-12-10",
+   "lib": "Correction",
+   "ts": 1796904897861
+  },
+  {
+   "id": "mxhissva54jc",
+   "caisse": "pp",
+   "type": "t",
+   "montant": 4200000,
+   "date": "2026-12-10",
+   "lib": "BVB792978",
+   "ts": 1796904929062,
+   "dest": "bq"
+  },
+  {
+   "id": "mxhitls36774",
+   "caisse": "re",
+   "type": "s",
+   "montant": 26000,
+   "date": "2026-12-10",
+   "lib": "Sortie",
+   "ts": 1796904966531
+  },
+  {
+   "id": "mxhiuebicpn4",
+   "caisse": "es",
+   "type": "s",
+   "montant": 15000,
+   "date": "2026-12-10",
+   "lib": "Ach forfait internet malitel 35 Go",
+   "ts": 1796905003518
+  },
+  {
+   "id": "mxhizl0paw9b",
+   "caisse": "re",
+   "type": "s",
+   "montant": 5750,
+   "date": "2026-12-10",
+   "lib": "Sortie",
+   "ts": 1796905245481
+  },
+  {
+   "id": "mxhj0dl1d08q",
+   "caisse": "re",
+   "type": "c",
+   "montant": 326825,
+   "date": "2026-12-10",
+   "lib": "Compte à 12hoo",
+   "ts": 1796905282501
+  },
+  {
+   "id": "mxhj126qohlo",
+   "caisse": "pp",
+   "type": "c",
+   "montant": 84000,
+   "date": "2026-12-10",
+   "lib": "Après virement",
+   "ts": 1796905314386
+  },
+  {
+   "id": "mxhj1oun37v5",
+   "caisse": "pc",
+   "type": "c",
+   "montant": 3500000,
+   "date": "2026-12-10",
+   "lib": "Vérifier le 101226",
+   "ts": 1796905343759
+  },
+  {
+   "id": "mxhjawv0qtgp",
+   "caisse": "bq",
+   "type": "s",
+   "montant": 2000000,
+   "date": "2026-12-10",
+   "lib": "OVN976220/RELIQ RLV88217 CAMED",
+   "ts": 1796905774044
+  },
+  {
+   "id": "mxhjc6yjjan6",
+   "caisse": "bq",
+   "type": "s",
+   "montant": 908651,
+   "date": "2026-12-10",
+   "lib": "OVN889356/REG RLVN22847 UBIPHARM",
+   "ts": 1796905833787
+  },
+  {
+   "id": "mxhjekv04a94",
+   "caisse": "bq",
+   "type": "s",
+   "montant": 818778,
+   "date": "2026-12-10",
+   "lib": "OVN309517/REG RLV OCT 26 PHARMA+",
+   "ts": 1796905945116
+  },
+  {
+   "id": "mxhkvtqlb61f",
+   "caisse": "re",
+   "type": "s",
+   "montant": 5000,
+   "date": "2026-12-10",
+   "lib": "Viande russe",
+   "ts": 1796908429390
+  },
+  {
+   "id": "mxhwiymjvtmg",
+   "caisse": "re",
+   "type": "s",
+   "montant": 1500,
+   "date": "2026-12-10",
+   "lib": "Pain du 101226",
+   "ts": 1796927984588
+  },
+  {
+   "id": "mxi5vsil71l9",
+   "caisse": "re",
+   "type": "e",
+   "montant": 79000,
+   "date": "2026-12-10",
+   "lib": "Vte du 10",
+   "ts": 1796943699741
+  },
+  {
+   "id": "mxi5wflsqqqs",
+   "caisse": "re",
+   "type": "c",
+   "montant": 399825,
+   "date": "2026-12-10",
+   "lib": "Vérification ok",
+   "ts": 1796943729664
+  },
+  {
+   "id": "mxiq11zvp3y3",
+   "caisse": "pp",
+   "type": "e",
+   "montant": 736375,
+   "date": "2026-12-11",
+   "lib": "Recettes du 101226",
+   "ts": 1796977537627
+  },
+  {
+   "id": "mxiyp227d35w",
+   "caisse": "om",
+   "type": "s",
+   "montant": 11000,
+   "date": "2026-12-11",
+   "lib": "Forfait orange",
+   "ts": 1796992094383
+  },
+  {
+   "id": "mxloqoqbxh1x",
+   "caisse": "pp",
+   "type": "e",
+   "montant": 489500,
+   "date": "2026-12-13",
+   "lib": "Recettes du 111226",
+   "ts": 1797156772787
+  },
+  {
+   "id": "mxlor9tqmufz",
+   "caisse": "pp",
+   "type": "s",
+   "montant": 118500,
+   "date": "2026-12-13",
+   "lib": "Téléphone Aissata",
+   "ts": 1797156800126
+  },
+  {
+   "id": "mxlort7ztu9g",
+   "caisse": "pp",
+   "type": "e",
+   "montant": 399500,
+   "date": "2026-12-13",
+   "lib": "Recettes du 121226",
+   "ts": 1797156825263
+  },
+  {
+   "id": "mxlot1wgoosd",
+   "caisse": "pp",
+   "type": "s",
+   "montant": 300000,
+   "date": "2026-12-13",
+   "lib": "Dépôt omoney",
+   "ts": 1797156883168
+  },
+  {
+   "id": "mxlotkzaxp7s",
+   "caisse": "pp",
+   "type": "s",
+   "montant": 30000,
+   "date": "2026-12-13",
+   "lib": "Prêt nana",
+   "ts": 1797156907894
+  },
+  {
+   "id": "mxlovzpubkdm",
+   "caisse": "es",
+   "type": "t",
+   "montant": 10500,
+   "date": "2026-12-13",
+   "lib": "Depot",
+   "ts": 1797157020306,
+   "dest": "om"
+  },
+  {
+   "id": "mxlp23vz1jw1",
+   "caisse": "pp",
+   "type": "s",
+   "montant": 20000,
+   "date": "2026-12-13",
+   "lib": "Prêt tata",
+   "ts": 1797157305647
+  },
+  {
+   "id": "mxn0pccd96md",
+   "caisse": "pp",
+   "type": "e",
+   "montant": 493000,
+   "date": "2026-12-14",
+   "lib": "VTE DU 131226",
+   "ts": 1797237331645
+  },
+  {
+   "id": "mxn0pwrhl0cl",
+   "caisse": "pp",
+   "type": "s",
+   "montant": 150000,
+   "date": "2026-12-14",
+   "lib": "Nourriture",
+   "ts": 1797237358109
+  },
+  {
+   "id": "mxn8jt2tayhw",
+   "caisse": "pop",
+   "type": "s",
+   "montant": 8000,
+   "date": "2026-12-14",
+   "lib": "Popote du 14 et 15",
+   "ts": 1797250510325
+  },
+  {
+   "id": "mxnjtsrh5scc",
+   "caisse": "re",
+   "type": "e",
+   "montant": 76100,
+   "date": "2026-12-12",
+   "lib": "Ventes du 121226",
+   "ts": 1797269452253
+  },
+  {
+   "id": "mxnjuhlb4yhz",
+   "caisse": "re",
+   "type": "s",
+   "montant": 34250,
+   "date": "2026-12-12",
+   "lib": "Achats du 121226",
+   "ts": 1797269484431
+  },
+  {
+   "id": "mxnjv0owklq1",
+   "caisse": "re",
+   "type": "s",
+   "montant": 5000,
+   "date": "2026-12-12",
+   "lib": "Acompte kadidia",
+   "ts": 1797269509184
+  },
+  {
+   "id": "mxnjvh83fr1s",
+   "caisse": "re",
+   "type": "s",
+   "montant": 2250,
+   "date": "2026-12-12",
+   "lib": "Monnaie non rendu",
+   "ts": 1797269530611
+  },
+  {
+   "id": "mxnjw5m36i32",
+   "caisse": "re",
+   "type": "s",
+   "montant": 28200,
+   "date": "2026-12-13",
+   "lib": "Achats du 131226",
+   "ts": 1797269562220
+  },
+  {
+   "id": "mxnjx8o8qnuc",
+   "caisse": "re",
+   "type": "s",
+   "montant": 15750,
+   "date": "2026-12-14",
+   "lib": "Achats du 141226",
+   "ts": 1797269612840
+  },
+  {
+   "id": "mxnjy1ac3w7v",
+   "caisse": "re",
+   "type": "s",
+   "montant": 550,
+   "date": "2026-12-14",
+   "lib": "Monnaie non rendu",
+   "ts": 1797269649924
+  },
+  {
+   "id": "mxnjzfsowe5i",
+   "caisse": "om",
+   "type": "c",
+   "montant": 38275,
+   "date": "2026-12-14",
+   "lib": "Vérification",
+   "ts": 1797269715384
+  },
+  {
+   "id": "mxnk0af2vayt",
+   "caisse": "om",
+   "type": "s",
+   "montant": 10500,
+   "date": "2026-12-14",
+   "lib": "Abonnement wifi orange",
+   "ts": 1797269755070
+  },
+  {
+   "id": "mxnk0iwyhblt",
+   "caisse": "om",
+   "type": "c",
+   "montant": 38275,
+   "date": "2026-12-14",
+   "lib": "",
+   "ts": 1797269766082
+  }
+ ]
+}
